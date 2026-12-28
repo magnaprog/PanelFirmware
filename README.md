@@ -1,3 +1,5 @@
+<img src="images/icon.svg" width="128" height="128" alt="PanelFirmware icon">
+
 # PanelFirmware
 
 A macOS driver for the ASUS ZenBook Pro Duo 15 OLED UX582LR. It controls the light and power of the ScreenPad, and corrects the order in which both panels light up and go dark around sleep.
