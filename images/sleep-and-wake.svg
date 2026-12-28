@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 362" width="800" height="362" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+<text x="0" y="18" fill="#191919" font-size="15" text-anchor="start" font-weight="600">Waking: macOS alone lights the OLED 0.9 to 1.4 s before its picture</text>
+<path d="M190 36L190 124" stroke="#e7e7e7" stroke-width="1" fill="none"/>
+<text x="190" y="142" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">-1.5 s</text>
+<path d="M298 36L298 124" stroke="#e7e7e7" stroke-width="1" fill="none"/>
+<text x="298" y="142" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">-1 s</text>
+<path d="M406 36L406 124" stroke="#e7e7e7" stroke-width="1" fill="none"/>
+<text x="406" y="142" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">-0.5 s</text>
+<path d="M514 36L514 124" stroke="#c2c2c2" stroke-width="1" fill="none"/>
+<text x="514" y="142" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">Picture</text>
+<path d="M622 36L622 124" stroke="#e7e7e7" stroke-width="1" fill="none"/>
+<text x="622" y="142" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">0.5 s</text>
+<path d="M730 36L730 124" stroke="#e7e7e7" stroke-width="1" fill="none"/>
+<text x="730" y="142" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">1 s</text>
+<text x="178" y="56" fill="#191919" font-size="13" text-anchor="end" font-weight="400">Picture</text>
+<text x="178" y="84" fill="#191919" font-size="13" text-anchor="end" font-weight="400">Light, macOS alone</text>
+<text x="178" y="112" fill="#191919" font-size="13" text-anchor="end" font-weight="400">Light, PanelFirmware</text>
+<path d="M514 44H726q4 0 4 4v8q0 4 -4 4H514Z" fill="#257de0" opacity="1"/>
+<path d="M211.6 72H510q4 0 4 4v8q0 4 -4 4H211.6Z" fill="#f47230" opacity="0.35"/>
+<path d="M319.6 72H726q4 0 4 4v8q0 4 -4 4H319.6Z" fill="#f47230" opacity="1"/>
+<path d="M578.8 100H726q4 0 4 4v8q0 4 -4 4H578.8Z" fill="#f47230" opacity="1"/>
+<text x="0" y="190" fill="#191919" font-size="15" text-anchor="start" font-weight="600">Going to sleep: time from the OLED&#x27;s light off to the end of its picture and power</text>
+<rect x="190" y="206" width="12" height="12" rx="3" fill="#257de0"/>
+<text x="208" y="216" fill="#666666" font-size="13" text-anchor="start" font-weight="400">Picture</text>
+<rect x="280" y="206" width="12" height="12" rx="3" fill="#00b894"/>
+<text x="298" y="216" fill="#666666" font-size="13" text-anchor="start" font-weight="400">Power</text>
+<path d="M190 230L190 338" stroke="#c2c2c2" stroke-width="1" fill="none"/>
+<text x="190" y="356" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">0 ms</text>
+<path d="M325 230L325 338" stroke="#e7e7e7" stroke-width="1" fill="none"/>
+<text x="325" y="356" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">200 ms</text>
+<path d="M460 230L460 338" stroke="#e7e7e7" stroke-width="1" fill="none"/>
+<text x="460" y="356" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">400 ms</text>
+<path d="M595 230L595 338" stroke="#e7e7e7" stroke-width="1" fill="none"/>
+<text x="595" y="356" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">600 ms</text>
+<path d="M730 230L730 338" stroke="#e7e7e7" stroke-width="1" fill="none"/>
+<text x="730" y="356" fill="#666666" font-size="12" text-anchor="middle" font-weight="400">800 ms</text>
+<text x="178" y="260" fill="#191919" font-size="13" text-anchor="end" font-weight="400">macOS alone</text>
+<path d="M190 240H190q2.025 0 2.025 2.025v11.95q0 2.025 -2.025 2.025H190Z" fill="#257de0" opacity="1"/>
+<text x="200.025" y="252" fill="#191919" font-size="12" text-anchor="start" font-weight="400">3 ms</text>
+<path d="M190 258H237.975q4 0 4 4v8q0 4 -4 4H190Z" fill="#00b894" opacity="1"/>
+<text x="249.975" y="270" fill="#191919" font-size="12" text-anchor="start" font-weight="400">77 ms</text>
+<text x="178" y="310" fill="#191919" font-size="13" text-anchor="end" font-weight="400">PanelFirmware</text>
+<path d="M190 290H321q4 0 4 4v8q0 4 -4 4H190Z" fill="#257de0" opacity="1"/>
+<text x="333" y="302" fill="#191919" font-size="12" text-anchor="start" font-weight="400">200 ms</text>
+<path d="M190 308H658.5q4 0 4 4v8q0 4 -4 4H190Z" fill="#00b894" opacity="1"/>
+<text x="670.5" y="320" fill="#191919" font-size="12" text-anchor="start" font-weight="400">700 ms</text>
+</svg>

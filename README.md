@@ -16,6 +16,11 @@ Every write is read back, and `ScreenPadLevel` shows what the firmware returned.
 
 ## Sleep and wake
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/sleep-and-wake-dark.svg">
+  <img alt="At wake, macOS alone lights the OLED 0.9 to 1.4 seconds before its picture, and PanelFirmware 0.3 seconds after it. At sleep, macOS alone ends the picture 3 ms and the power 77 ms after the light goes off. With PanelFirmware it is 200 ms and 700 ms." src="images/sleep-and-wake.svg">
+</picture>
+
 - At wake both panels stay dark until a real picture has stayed for 0.3 seconds. Then they light up within a few milliseconds of each other. Without the driver the OLED shows a green flash first.
 - At sleep the OLED keeps its picture for 200 ms after its light goes off and its power for 500 ms after the picture, as the display table in the BIOS asks.
 - The ScreenPad's level goes to 0 before sleep and comes back afterwards. Its power stays on, because macOS would otherwise set up both displays again.
