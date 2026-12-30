@@ -1,3 +1,5 @@
+// Copyright (c) 2026 Kevin Lee. Licensed under the GNU GPL v3. See LICENSE.
+
 // The light of the OLED and of the ScreenPad, and the ScreenPad's level through the ASUS firmware.
 // Around sleep both panels go dark before macOS stops their picture and light again once it has one. A panel lit without a
 // picture can flash green or show a white line.
